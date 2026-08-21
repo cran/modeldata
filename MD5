@@ -1,7 +1,7 @@
-f376574096b2a044b44a934ee7f95984 *DESCRIPTION
+36b322b839cf784906ba070adad04ad0 *DESCRIPTION
 14de833791761cabfb296b6e556e6279 *LICENSE
 9d92eee379d1827d5bffef1f3822169a *NAMESPACE
-3d40fee3d062a2d9f5b93ef13f5ba442 *NEWS.md
+5d0e4999d37f70f1a9350097a8b342be *NEWS.md
 da59251dad6a0d68563c54111a7ea91e *R/Chicago.R
 540cf5f818f50dbda8e2fa96069682af *R/Smithsonian.R
 3d8a342edc3e896b3f7ea1b22f49ca80 *R/ad_data.R
@@ -15,6 +15,7 @@ f9ea90b73708de3fcc7ed499b60c1753 *R/cat_adoption.R
 b62a6c4538c5f6576585765950615666 *R/check_times.R
 fbbfe12cf6480066afdb22f2472b6d63 *R/chem_proc_yield.R
 a5d3e77050cf6a26481ab227846e33dc *R/churn.R
+9257d1185643ac27daf9d21bd05530fe *R/cls_data_2026.R
 9a95ab144cdf05ddc9ae6f8e22ac9c31 *R/concrete.R
 6d8b0d1e44553c22a9a5c25c03ee96fc *R/covers.R
 d164358c94aad14c959f2a383563c83d *R/credit_data.R
@@ -51,7 +52,7 @@ a69d55abd3ad106411d7b9b0b18575fd *R/taxi.R
 96045b2cd6e57effe9a32c6966371642 *R/two_class_dat.R
 1b38fb8a1e3c5d67c22b80ca810c787b *R/wa_churn.R
 98b5ac8223b65e602d60992fdfafdd64 *README.md
-1bf18d9c216b8d95033f0bd2fe2906b2 *build/partial.rdb
+76e123f5dcc8dee07678412adc0a2a84 *build/partial.rdb
 590493d381409f05a467616ce039a786 *data/Chicago.rda
 6b5fbfc2c53fdbfad061381207472e8b *data/Sacramento.RData
 f1b618ee84ff76424f9fc2bf115198b4 *data/Smithsonian.RData
@@ -65,6 +66,7 @@ bbad41c4992afbb1897c9e7dd03f9b73 *data/cat_adoption.rda
 487bde50c24a69acd1900c743e87e56c *data/cells.RData
 161b69b4a8c5795dd01e1b11a74345e8 *data/check_times.rda
 99b67eeee82707d131962198debd9b86 *data/chem_proc_yield.rda
+5b0b5be2819f0c60b0b55537058036b8 *data/cls_data_2026.rda
 7e0fc1d028ec9b7ac369757ff7767a61 *data/concrete.RData
 284d16b49994189ad9ca68acb8370188 *data/covers.RData
 64dddbafa12b116014ee324d478d1cb0 *data/credit_data.RData
@@ -98,8 +100,8 @@ f3f56da5de044832a40f04f0a68df0b4 *data/taxi.rda
 1bdd5dc55abc3b2f6997267df31d9b04 *data/two_class_dat.RData
 2a5a5aa9196fe2284406a54f285e5882 *data/two_class_example.rda
 08cf85ed74458a55e81a61d1a8f799fa *data/wa_churn.rda
-591d5dd25150fa5d8d35fa337e251751 *man/Chicago.Rd
-c9fef38db24668845f8fbf076316ff30 *man/Sacramento.Rd
+d003423cc72126c21357988b64e7e182 *man/Chicago.Rd
+7ee455cbd37a361bad62e319bbe62769 *man/Sacramento.Rd
 a5b0b1de31ebbecb2bf7485779d1769a *man/Smithsonian.Rd
 f5dbdfcc9c276f5a03b0afa175cd7943 *man/ad_data.Rd
 2aa50df266f4cf4fa71efb67900baca9 *man/ames.Rd
@@ -108,9 +110,10 @@ e28df6db1be1c0e4eaf8d5f3976652c5 *man/attrition.Rd
 ab6d35b0ab54de0b2e3bad0e607994c5 *man/bivariate.Rd
 e302ae26c275e6312682eed423906624 *man/car_prices.Rd
 d55921d9f2e9a88c8455d5691b347401 *man/cat_adoption.Rd
-8d0415b81281c65879c40cc685c86dd8 *man/cells.Rd
+5d155c9aca623e2d4a7482aa6d902e26 *man/cells.Rd
 d201479e7dcc230a6439b4f27453e224 *man/check_times.Rd
 38224d32ee0625cf3061f4746f658c59 *man/chem_proc_yield.Rd
+827a6387f1e26f3c45b2c07412aa99f8 *man/cls_data_2026.Rd
 a34cfeb3712717f8d8f3fc19c12a3263 *man/concrete.Rd
 b0b0dc98cbfa5e159293cc67ce0215f9 *man/covers.Rd
 1a5155f4aeb226097605b3effab8e6be *man/credit_data.Rd
@@ -128,7 +131,7 @@ b59c05dcfc62b1492f2947d5d71ce484 *man/leaf_id_flavia.Rd
 93a1d984c794c1b13549dc58257b359d *man/lending_club.Rd
 7aaec813e9f2310c1b52e475e1947f03 *man/meats.Rd
 150b1f377152f0834e5e45c8add9e010 *man/mlc_churn.Rd
-3afe9ac1192ab6e8f4288532fd5282c3 *man/modeldata-package.Rd
+4d4243789f6923d32aefdf1284327907 *man/modeldata-package.Rd
 bc5781f03986ae206db9b0d963c1bab8 *man/oils.Rd
 302bb6e82efdbf6e5e4c90ec32024111 *man/parabolic.Rd
 10ce10aa1b20707b3a3b3527a656a5fd *man/pathology.Rd
@@ -137,7 +140,7 @@ ebe466adc1443ccb1f8ed5d133a9f8b6 *man/penguins.Rd
 7cb40e8bb4786663188864618675379f *man/permeability_qsar.Rd
 568c0ce1cf7d4f74bbda8a139b41fe42 *man/rmd/ames.md
 bc365d3d329ca038f4acb91379c52b6a *man/scat.Rd
-ae8d92981714b8348e7e7f3a1722a75b *man/sim_classification.Rd
+a2ffd439583a837bd45be3025321f50c *man/sim_classification.Rd
 a307b14278c84f680d54199681499eba *man/small_fine_foods.Rd
 b6d77e683d4ec39729f6fd4bec160821 *man/solubility_test.Rd
 789b27e129fa9d10c38b4510ab22e827 *man/stackoverflow.Rd
